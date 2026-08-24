@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MineCore Hosting — Power Your Minecraft World.">
+<title>MineCore Hosting — Power Your Minecraft World</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+<div class="bg-grid"></div><div class="particles" id="particles"></div>
+<nav class="navbar navbar-expand-lg fixed-top" id="navbar"><div class="container">
+<a class="navbar-brand" href="#"><span class="logo-cube">◆</span> MINECORE <small>HOSTING</small></a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><i class="fa-solid fa-bars"></i></button>
+<div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+<li><a href="#home">Home</a></li><li><a href="#plans">Minecraft Hosting</a></li><li><a href="#plans">Pricing</a></li><li><a href="#features">Features</a></li><li><a href="game-panel.html">Game Panel</a></li><li><a href="#status">Status</a></li><li><a href="#support">Support</a></li>
+<li><a class="btn btn-outline-neon ms-lg-2" href="login.html">Login</a></li><li><a class="btn btn-neon" href="register.html">Deploy Server</a></li>
+</ul></div></div></nav>
+
+<header id="home" class="hero"><div class="container"><div class="row align-items-center min-vh-100 py-5">
+<div class="col-lg-7 reveal"><div class="eyebrow"><span class="pulse"></span> All systems operational</div>
+<h1>POWER YOUR<br><span>MINECRAFT WORLD</span><br>WITHOUT LIMITS.</h1>
+<p class="lead">High-performance Minecraft hosting with instant deployment, powerful hardware and an easy-to-use control panel.</p>
+<div class="d-flex flex-wrap gap-3"><a href="#plans" class="btn btn-neon btn-lg">Deploy Server <i class="fa-solid fa-arrow-right"></i></a><a href="#plans" class="btn btn-ghost btn-lg">View Plans</a></div>
+<div class="hero-meta"><span><i class="fa-solid fa-bolt"></i> Instant setup</span><span><i class="fa-solid fa-shield-halved"></i> DDoS protection</span><span><i class="fa-solid fa-hard-drive"></i> NVMe storage</span></div></div>
+<div class="col-lg-5 reveal delay-1"><div class="server-card tilt"><div class="card-top"><b>MINECORE SERVER</b><span class="online"><i></i> ONLINE</span></div><div class="server-name">Survival SMP</div>
+<div class="metric"><span>CPU</span><div><b style="width:72%"></b></div><em>72%</em></div><div class="metric"><span>RAM</span><div><b style="width:48%"></b></div><em>48%</em></div><div class="metric"><span>PLAYERS</span><strong>24 / 100</strong></div>
+<div class="server-ip">play.minecore.host:25565 <button onclick="copyIP()"><i class="fa-regular fa-copy"></i></button></div></div></div>
+</div></div></header>
+
+<section class="stats"><div class="container"><div class="row g-3">
+<div class="col-6 col-lg-3"><div class="stat"><strong data-count="25000">0</strong><span>+ Minecraft Servers</span></div></div>
+<div class="col-6 col-lg-3"><div class="stat"><strong>99.9%</strong><span>Network Uptime</span></div></div>
+<div class="col-6 col-lg-3"><div class="stat"><strong data-count="50">0</strong><span>+ Global Locations</span></div></div>
+<div class="col-6 col-lg-3"><div class="stat"><strong>24/7</strong><span>Support</span></div></div>
+</div></div></section>
+
+<section id="features" class="section"><div class="container"><div class="section-head reveal"><span>WHY MINECORE</span><h2>Everything your server needs.</h2><p>Powerful infrastructure wrapped in a control panel anyone can use.</p></div>
+<div class="row g-4">
+<div class="col-md-6 col-lg-4 reveal"><div class="feature-card"><div class="icon"><i class="fa-solid fa-bolt"></i></div><h3>Instant Deployment</h3><p>Deploy your Minecraft server in seconds.</p></div></div>
+<div class="col-md-6 col-lg-4 reveal"><div class="feature-card"><div class="icon"><i class="fa-solid fa-shield-halved"></i></div><h3>DDoS Protection</h3><p>Keep your server protected around the clock.</p></div></div>
+<div class="col-md-6 col-lg-4 reveal"><div class="feature-card"><div class="icon"><i class="fa-solid fa-rocket"></i></div><h3>NVMe Performance</h3><p>Fast storage for smoother worlds and faster loading.</p></div></div>
+<div class="col-md-6 col-lg-4 reveal"><div class="feature-card"><div class="icon"><i class="fa-solid fa-globe"></i></div><h3>Global Locations</h3><p>Choose the location closest to your players.</p></div></div>
+<div class="col-md-6 col-lg-4 reveal"><div class="feature-card"><div class="icon"><i class="fa-solid fa-database"></i></div><h3>Automated Backups</h3><p>Protect your Minecraft world with reliable backups.</p></div></div>
+<div class="col-md-6 col-lg-4 reveal"><div class="feature-card"><div class="icon"><i class="fa-solid fa-gamepad"></i></div><h3>Easy Game Panel</h3><p>Manage your server without complicated commands.</p></div></div>
+</div></div></section>
+
+<section id="plans" class="section plans"><div class="container"><div class="section-head reveal"><span>SERVER PLANS</span><h2>Choose your power level.</h2><p>Upgrade anytime as your community grows.</p></div>
+<div class="row g-4 align-items-stretch">
+<div class="col-lg-4 reveal"><div class="price-card"><h3>STARTER</h3><div class="price">$3.99<small>/ month</small></div><ul><li><i class="fa-solid fa-memory"></i>2 GB RAM</li><li><i class="fa-solid fa-microchip"></i>1 CPU Core</li><li><i class="fa-solid fa-hard-drive"></i>20 GB SSD</li><li><i class="fa-solid fa-check"></i>DDoS Protection</li><li><i class="fa-solid fa-check"></i>Instant Setup</li><li><i class="fa-solid fa-check"></i>Free Subdomain</li></ul><a href="register.html" class="btn btn-ghost w-100">Deploy Starter</a></div></div>
+<div class="col-lg-4 reveal"><div class="price-card popular"><div class="ribbon">MOST POPULAR</div><h3>PRO</h3><div class="price">$7.99<small>/ month</small></div><ul><li><i class="fa-solid fa-memory"></i>4 GB RAM</li><li><i class="fa-solid fa-microchip"></i>2 CPU Cores</li><li><i class="fa-solid fa-hard-drive"></i>50 GB NVMe</li><li><i class="fa-solid fa-check"></i>DDoS Protection</li><li><i class="fa-solid fa-check"></i>Automated Backups</li><li><i class="fa-solid fa-check"></i>Advanced Game Panel</li><li><i class="fa-solid fa-check"></i>Priority Support</li></ul><a href="register.html" class="btn btn-neon w-100">Deploy Pro</a></div></div>
+<div class="col-lg-4 reveal"><div class="price-card"><h3>ULTRA</h3><div class="price">$14.99<small>/ month</small></div><ul><li><i class="fa-solid fa-memory"></i>8 GB RAM</li><li><i class="fa-solid fa-microchip"></i>4 CPU Cores</li><li><i class="fa-solid fa-hard-drive"></i>100 GB NVMe</li><li><i class="fa-solid fa-check"></i>Advanced DDoS Protection</li><li><i class="fa-solid fa-check"></i>Daily Backups</li><li><i class="fa-solid fa-check"></i>Dedicated Resources</li><li><i class="fa-solid fa-check"></i>Priority Support</li></ul><a href="register.html" class="btn btn-ghost w-100">Deploy Ultra</a></div></div>
+</div></div></section>
+
+<section class="section deploy"><div class="container"><div class="deploy-box reveal"><div><span>GITHUB PAGES EDITION</span><h2>Ready to showcase MineCore.</h2><p>This version is static and works directly on GitHub Pages. Connect a PHP/API backend later for real hosting operations.</p></div><a href="game-panel.html" class="btn btn-neon">Open Game Panel</a></div></div></section>
+
+<section id="status" class="section"><div class="container"><div class="section-head"><span>SYSTEM STATUS</span><h2>Everything is operational.</h2></div><div class="status-grid">
+<div class="status-item"><span><i class="pulse"></i>Website</span><b>Operational</b></div><div class="status-item"><span><i class="pulse"></i>API</span><b>Operational</b></div><div class="status-item"><span><i class="pulse"></i>Game Panel</span><b>Operational</b></div><div class="status-item"><span><i class="pulse"></i>Singapore Node</span><b>Operational</b></div><div class="status-item"><span><i class="pulse"></i>Germany Node</span><b>Operational</b></div><div class="status-item"><span><i class="pulse"></i>US Node</span><b>Operational</b></div><div class="status-item"><span><i class="pulse"></i>Database</span><b>Operational</b></div>
+</div></div></section>
+
+<section id="support" class="section faq"><div class="container"><div class="section-head"><span>FAQ</span><h2>Questions, answered.</h2></div><div class="accordion" id="faq">
+<div class="accordion-item"><h3><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q1">How quickly is my server created?</button></h3><div id="q1" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">The showcase UI is ready for instant-deployment integration with your backend/node system.</div></div></div>
+<div class="accordion-item"><h3><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">Can I install plugins?</button></h3><div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Yes. The game panel includes a plugins section in the static demo.</div></div></div>
+<div class="accordion-item"><h3><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q3">Can I upload my own world?</button></h3><div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">The file manager UI is included; real uploads require a backend.</div></div></div>
+<div class="accordion-item"><h3><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q4">Do you provide backups?</button></h3><div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Backup controls are represented in the game panel UI.</div></div></div>
+</div></div></section>
+
+<footer><div class="container"><div class="footer-main"><div><a class="navbar-brand" href="#"><span class="logo-cube">◆</span> MINECORE <small>HOSTING</small></a><p>Build. Host. Play.</p></div><div><b>Hosting</b><a href="#plans">Minecraft Hosting</a><a href="#plans">Game Hosting</a><a href="#plans">VPS</a><a href="#plans">Pricing</a></div><div><b>Company</b><a href="#features">Features</a><a href="#status">Status</a><a href="#support">Contact</a></div><div><b>Support</b><a href="#support">Knowledge Base</a><a href="#support">Support Center</a><a href="#status">Server Status</a><a href="#">Discord</a></div></div><div class="copyright">© 2026 MineCore Hosting. All rights reserved.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="assets/js/app.js"></script>
+</body></html>
